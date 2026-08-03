@@ -1,0 +1,32 @@
+[
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 822040,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/03w3zyiyh1cr1.js",
+      ".next/static/chunks/3_q6n9ot_i4iy.js",
+      ".next/static/chunks/1mkpvl4a2sh-s.js",
+      ".next/static/chunks/turbopack-29m4k2po70aq3.js",
+      ".next/static/chunks/2z4y1oo3jobtw.js",
+      ".next/static/chunks/turbopack-26qwenjt4jws0.js"
+    ]
+  },
+  {
+    "route": "/404",
+    "firstLoadUncompressedJsBytes": 333912,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2z4y1oo3jobtw.js",
+      ".next/static/chunks/1mkpvl4a2sh-s.js",
+      ".next/static/chunks/turbopack-26qwenjt4jws0.js"
+    ]
+  },
+  {
+    "route": "/api/precios",
+    "firstLoadUncompressedJsBytes": 333912,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2z4y1oo3jobtw.js",
+      ".next/static/chunks/1mkpvl4a2sh-s.js",
+      ".next/static/chunks/turbopack-26qwenjt4jws0.js"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="20" x2="168" y2="174" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081120"/>
+      <stop offset="1" stop-color="#12284a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="52" y1="44" x2="144" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ae3ff"/>
+      <stop offset="0.5" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="shadow" x="20" y="18" width="152" height="160" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect x="14" y="14" width="164" height="164" rx="40" fill="url(#bg)"/>
+  <circle cx="96" cy="96" r="58" fill="url(#accent)" opacity="0.14"/>
+  <g filter="url(#shadow)">
+    <circle cx="96" cy="96" r="52" fill="#0f172a" stroke="#23436d" stroke-width="4"/>
+    <circle cx="96" cy="96" r="38" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-dasharray="190 60" transform="rotate(-16 96 96)"/>
+    <path d="M52 124L74 108L92 114L117 84L140 72" stroke="#7ae3ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 124L74 108L92 114L117 84L140 72" stroke="#7ae3ff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.12"/>
+    <circle cx="74" cy="108" r="8" fill="#4ade80"/>
+    <circle cx="117" cy="84" r="8" fill="#f59e0b"/>
+    <path d="M78 60H116C120.418 60 124 63.5817 124 68V124C124 128.418 120.418 132 116 132H78C73.5817 132 70 128.418 70 124V68C70 63.5817 73.5817 60 78 60Z" fill="#0b1324" stroke="#2d4c77" stroke-width="4"/>
+    <path d="M84 74H108" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+    <path d="M84 92H108" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+    <path d="M84 110H100" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

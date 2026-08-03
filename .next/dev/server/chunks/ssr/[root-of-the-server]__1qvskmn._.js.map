@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/martin/my-app/pages/_app.tsx"],"sourcesContent":["import type { AppProps } from 'next/app';\nimport '../src/index.css';\n\nexport default function MyApp({ Component, pageProps }: AppProps) {\n  return <Component {...pageProps} />;\n}\n"],"names":["MyApp","Component","pageProps"],"mappings":";;;;;;;AAGe,SAASA,MAAM,EAAEC,SAAS,EAAEC,SAAS,EAAY;IAC9D,qBAAO,qKAACD;QAAW,GAAGC,SAAS;;;;;;AACjC"}}]
+}
